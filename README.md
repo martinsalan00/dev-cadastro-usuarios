@@ -1,3 +1,43 @@
+# 🖥️🎨 Frontend – Gerenciamento de Usuários  
+
+🎯 **Interface moderna e responsiva para interagir com a API do backend!**  
+
+---
+
+## 🧩 **Sobre o Projeto**  
+Este é o 🌐 **frontend** do sistema.  
+Ele consome a API REST do backend e exibe os dados dos usuários de maneira clara e estilosa.  
+
+📚 **Stack Principal**:
+- ⚛️ **React**  
+- 🛠️ **Axios** para chamadas HTTP  
+- 🚦 **React Router**  
+- 🎨 **Styled Components**  
+
+---
+
+## 🖌️ **Funcionalidades da Interface**  
+
+✔️ Listar usuários cadastrados  
+✔️ Criar novos registros  
+✔️ Atualizar informações existentes  
+✔️ Excluir usuários com apenas um clique  
+
+---
+
+## 📦 **Como Rodar Localmente**  
+
+1️⃣ Clone o repositório.  
+2️⃣ Instale as dependências com `npm install`.  
+3️⃣ Configure o endpoint do backend em `src/services/api.js` se necessário.  
+4️⃣ Rode a aplicação com `npm run dev`.  
+5️⃣ Acesse no navegador: `http://localhost:5173` (ou porta exibida no terminal).  
+
+💡 **Dica:** O frontend já vem com componentes prontos para facilitar a manutenção.
+
+---
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
